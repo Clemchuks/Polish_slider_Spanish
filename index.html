@@ -85,6 +85,83 @@
 }
 .tile__copy p{margin:0;font-size:1.02rem;color:var(--primary)}
 .tile__copy h4{margin:.2rem 0 0;font-size:1.4rem;font-weight:700;color:var(--primary)}
+
+/* ============  MOBILE REFINEMENTS  ============ */
+
+/* Base: small screens first */
+@media (max-width: 640px){
+  .card{
+    max-width: 560px;        /* overall cap */
+    width: 85vw;             /* shrink on phones */
+    margin: 14px auto;
+    padding: clamp(.85rem, 3.5vw, 1.1rem);
+    border-radius: 10px;
+    box-shadow: 0 0 14px #0002;
+  }
+
+  /* Header */
+  .card__head{ margin-bottom:.75rem }
+  .card__title{ font-size:1.25rem }
+  .card__badge{ font-size:.85rem; padding:.28em .9em }
+
+  /* Photo */
+  .card__photo{ margin-bottom:.5rem }
+  .card__photo img{ max-width: 200px }
+
+  /* Progress */
+  .prog-wrap{ padding:.3em; margin-bottom:.6em }
+  .slider{ height:.6em }
+  .slider__knob{
+    width:1.6em; height:1.6em;
+    border:.25em solid #3f485233;
+    box-shadow:0 .25em .55em #4442;
+  }
+  .slider__label{
+    top:-2.4em;
+    font-size:.8em;
+    padding:.32em .6em;
+    border-radius:3px;
+  }
+
+  /* Scale labels */
+  .scale{ font-size:.85rem; padding:0 .2rem .7rem }
+
+  /* Alert panel */
+  .alert{
+    gap:.75rem; padding:1rem; margin-bottom:1.1rem; border-radius:10px;
+  }
+  .alert svg{ width:40px; height:40px; padding:8px; border-radius:10px }
+  .alert strong{ font-size:1rem }
+  .alert p{ font-size:.9rem }
+
+  /* Stats tiles */
+  .tile-grid{
+    grid-template-columns: 1fr;    /* stack to single column */
+    gap:1rem;
+  }
+  .tile{
+    padding:1rem; border-radius:12px;
+  }
+  .tile__icon{
+    flex:0 0 52px; width:52px; height:52px; font-size:28px; border-radius:12px;
+  }
+  .tile__copy p{ font-size:.95rem }
+  .tile__copy h4{ font-size:1.2rem }
+}
+
+/* Extra-small devices */
+@media (max-width: 360px){
+  .card{ width: 80vw; padding:.75rem; border-radius:9px }
+  .card__title{ font-size:1.1rem }
+  .card__badge{ font-size:.78rem }
+  .card__photo img{ max-width: 170px }
+  .slider__label{ top:-2.2em; font-size:.78em }
+  .scale{ font-size:.8rem }
+  .tile__icon{ flex-basis:46px; width:46px; height:46px; font-size:24px }
+  .tile__copy p{ font-size:.9rem }
+  .tile__copy h4{ font-size:1.08rem }
+}
+
 </style>
 
 <!-- ============  MARCADO (ES)  ============ -->
